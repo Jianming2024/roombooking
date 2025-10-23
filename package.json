@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "plop": "^4.0.4",
+    "inquirer-autocomplete-prompt": "^3.0.0"
+  }
+}
